@@ -203,6 +203,46 @@ const DOCTORS = [
       { y: "2023-2026", t: "Médecin du travail — Groupe Rouandi, Marrakech" },
       { y: "2024-2026", t: "Médecin du travail — TGCC · SOS Village, Marrakech" }
     ]
+  },
+  /* ───────────── MÉDECIN 3 : Dr Benslimane Yassine (chirurgien-dentiste, Fès) — carte noir & blanc « sourire » ───────────── */
+  {
+    slug: "dr-benslimane",
+    title: "Dr", firstName: "Yassine", lastName: "Benslimane",
+    specialty: "Chirurgien-dentiste",
+    subSpecialty: "Cabinet dentaire pluridisciplinaire",
+    photo: "photos/dr-benslimane.jpg",
+    clinic: "Dental House · Fès",
+    experience: "",
+    bio: "Chirurgien-dentiste à Fès, le Dr Benslimane Yassine vous accueille au cabinet Dental House, un cabinet dentaire pluridisciplinaire. Il propose une gamme complète de traitements pour préserver et embellir votre sourire : soins dentaires, chirurgie dentaire, esthétique et blanchiment, parodontologie et aligneurs dentaires.",
+    phone: "+212532330899", whatsapp: "+212612140206",
+    email: "cabinetdentairebensyassin@gmail.com",
+    address: "N°36, Lot. Bled Sehrij, Espace Meriem, Bureau 08, 1er étage, en face de Marjane Market (ex Acima), Fès",
+    mapsUrl: "https://maps.app.goo.gl/LbaykMgcBd6yec3TA",
+    hours: { lun: "09:30-13:00 / 15:00-19:00", mar: "09:30-13:00 / 15:00-19:00", mer: "09:30-13:00 / 15:00-19:00", jeu: "09:30-13:00 / 15:00-19:00", ven: "09:30-13:00 / 15:00-19:00", sam: "10:00-13:00", dim: "" },
+    instagram: "https://www.instagram.com/dentaal__house",
+    facebook: "",
+    linkedin: "",
+    website: "https://www.dentalhousefes.com",
+    websiteLabel: "Site du cabinet",
+    appointmentUrl: "https://wa.me/212612140206?text=" + encodeURIComponent("Bonjour Docteur, je souhaite prendre rendez-vous."),
+    theme: "noir",
+    animation: "dent",                   // animation sous la spécialité : une dent
+    servicesTitle: "Nos traitements",
+    services: [
+      { icon: "tooth", t: "Soins dentaires", s: "Caries, détartrage, prévention" },
+      { icon: "tooth", t: "Chirurgie dentaire", s: "Extractions, dents de sagesse" },
+      { icon: "tooth", t: "Esthétique dentaire", s: "Harmonie du sourire" },
+      { icon: "tooth", t: "Blanchiment", s: "Un sourire plus lumineux" },
+      { icon: "tooth", t: "Parodontologie", s: "Soins des gencives" },
+      { icon: "tooth", t: "Aligneurs dentaires", s: "Alignement discret" }
+    ],
+    stats: [
+      { v: "4,9/5", p: 98, l: "note Google" },
+      { v: "78",    p: 80, l: "avis patients" }
+    ],
+    expertiseTitle: "Formations",
+    expertise: ["Endodontie", "Prothèse fixée", "Extraction et dents de sagesse"],
+    career: []
   }
  
   /* ➕ AJOUTEZ ICI UN NOUVEAU MÉDECIN : n'oubliez pas la virgule après le "}" du médecin précédent */
