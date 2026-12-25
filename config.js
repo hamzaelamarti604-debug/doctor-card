@@ -218,7 +218,7 @@ const DOCTORS = [
     email: "cabinetdentairebensyassin@gmail.com",
     address: "N°36, Lot. Bled Sehrij, Espace Meriem, Bureau 08, 1er étage, en face de Marjane Market (ex Acima), Fès",
     mapsUrl: "https://maps.app.goo.gl/LbaykMgcBd6yec3TA",
-    hours: { lun: "09:30-13:00 / 15:00-19:00", mar: "09:30-13:00 / 15:00-19:00", mer: "09:30-13:00 / 15:00-19:00", jeu: "09:30-13:00 / 15:00-19:00", ven: "09:30-13:00 / 15:00-19:00", sam: "10:00-13:00", dim: "" },
+    hours: { lun: "09:00-17:00", mar: "09:00-17:00", mer: "09:00-17:00", jeu: "09:00-17:00", ven: "09:00-17:00", sam: "10:00-13:00", dim: "" },
     instagram: "https://www.instagram.com/dentaal__house",
     facebook: "",
     linkedin: "",
